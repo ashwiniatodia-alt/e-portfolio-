@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computer Vision &amp; Architecture — Academic E-Portfolio | Ashvini Kumar</title>
+  <meta name="description" content="Academic e-portfolio of Ashvini Kumar (B.Tech CSE — AI & ML, Manav Rachna University, Faridabad) for Computer Vision and Architecture, featuring the SANCHAY (SIH26006) multimodal maritime forecasting & YOLOv8s case study." />
+  <meta name="author" content="Ashvini Kumar" />
+  <meta name="theme-color" content="#040712" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Computer Vision &amp; Architecture — Academic E-Portfolio | Ashvini Kumar" />
+  <meta property="og:description" content="Exploring how machines see, understand, and make decisions. Coursework index, interactive four-tier architecture, YOLOv8s showcase, and SANCHAY (SIH26006) case study." />
+  <meta property="og:image" content="assets/images/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Computer Vision &amp; Architecture — Academic E-Portfolio" />
+  <meta name="twitter:description" content="Ashvini Kumar • B.Tech CSE (AI & ML), Manav Rachna University, Faridabad." />
+  <meta name="twitter:image" content="assets/images/og-preview.png" />
+
+  <!-- Favicon (relative path for GitHub Pages subdirectory compatibility) -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Pinned CDN Libraries (verified 2026 versions) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/lucide@1.33.0/dist/umd/lucide.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.6.4/dist/chart.umd.min.js"></script>
+
+  <!-- Portfolio Modules -->
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/architecture.js"></script>
+  <script defer src="assets/js/charts.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Brief Loading Screen -->
+  <div id="pageLoader" class="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-reticle"><span class="loader-dot"></span></div>
+      <div class="loader-text">Initializing Vision Portfolio…</div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Sticky Header -->
+  <header id="siteHeader" class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-mark" aria-label="Go to top — Computer Vision & Architecture E-Portfolio">
+        <img src="assets/images/favicon.svg" alt="" width="32" height="32" />
+        <span>CV<em>&amp;</em>Arch</span>
+      </a>
+
+      <nav id="navMenu" class="nav-menu" aria-label="Primary navigation">
+        <ul id="navLinks" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#modules">Modules</a></li>
+          <li><a href="#sanchay">SANCHAY</a></li>
+          <li><a href="#architecture">Architecture</a></li>
+          <li><a href="#cv-showcase">Vision</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#coursework">Coursework</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#reflection">Reflection</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="icon-btn" aria-label="Switch to light theme" title="Toggle theme">
+          <i data-lucide="sun"></i>
+        </button>
+        <button id="navToggle" type="button" class="icon-btn nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== A. HERO SECTION ==================== -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="reveal">
+            <div class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-student="heroStatusBadge">Academic E-Portfolio • B.Tech CSE (AI &amp; ML) • 2026</span>
+            </div>
+
+            <div class="hero-identity">
+              <strong data-student="name">Ashvini Kumar</strong>
+              <span aria-hidden="true">•</span>
+              <span data-student="university">Manav Rachna University, Faridabad</span>
+              <span class="placeholder-pill" title="Replace in assets/js/data.js" data-student="courseCode">[ADD CORRECT COURSE CODE]</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="gradient-text" data-student="heroHeadline">Exploring how machines see, understand, and make decisions.</span>
+            </h1>
+
+            <p class="hero-desc">
+              <strong data-student="portfolioTitle">Computer Vision &amp; Architecture — Academic E-Portfolio</strong>.
+              A structured showcase of core visual computing concepts, modular four-tier system design, and the
+              <strong>SANCHAY</strong> multimodal maritime forecasting &amp; vessel chartering case study (SIH26006).
+            </p>
+
+            <div class="hero-cta">
+              <a href="#sanchay" class="btn btn-primary">
+                <i data-lucide="layers"></i> View Projects
+              </a>
+              <a href="#architecture" class="btn btn-secondary">
+                <i data-lucide="network"></i> Explore Architecture
+              </a>
+              <a href="#resources" class="btn btn-ghost" data-github-personal>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.98 10.98 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> GitHub
+              </a>
+            </div>
+
+            <p class="hero-subnote">
+              <i data-lucide="shield-check" style="width:15px;height:15px;color:var(--accent-cyan);"></i>
+              Academic integrity first: synthetic benchmarks, baseline failures, and illustrative graphics are transparently labelled.
+            </p>
+          </div>
+
+          <!-- Decorative Animated CV Bounding-Box HUD (explicitly marked illustrative) -->
+          <aside class="glass-card cv-hud-card reveal" aria-label="Illustrative computer vision bounding-box visualization">
+            <div class="cv-hud-header">
+              <span>VIEWPORT // 4-TIER PIPELINE HUD</span>
+              <span class="cv-hud-tag">ILLUSTRATIVE ONLY</span>
+            </div>
+            <div class="cv-hud-viewport">
+              <div class="cv-hud-grid" aria-hidden="true"></div>
+              <div class="cv-scanline" aria-hidden="true"></div>
+              <svg class="cv-hud-svg" viewBox="0 0 400 300" aria-hidden="true">
+                <circle cx="96" cy="96" r="24" fill="none" stroke="rgba(34,211,238,0.22)" stroke-dasharray="4 4"/>
+                <circle cx="270" cy="118" r="22" fill="none" stroke="rgba(167,139,250,0.22)" stroke-dasharray="4 4"/>
+                <line x1="96" y1="96" x2="270" y2="118" stroke="rgba(56,189,248,0.28)" stroke-width="1" stroke-dasharray="5 5"/>
+                <line x1="180" y1="215" x2="270" y2="118" stroke="rgba(167,139,250,0.25)" stroke-width="1" stroke-dasharray="5 5"/>
+                <!-- Stylized vessel hulls purely for visual motif -->
+                <polygon points="62,92 106,80 122,94 108,108 66,112" fill="rgba(148,163,184,0.28)" stroke="rgba(148,163,184,0.5)" stroke-width="1"/>
+                <polygon points="236,118 278,108 294,119 280,130 238,132" fill="rgba(148,163,184,0.28)" stroke="rgba(148,163,184,0.5)" stroke-width="1"/>
+                <polygon points="130,214 198,200 220,214 202,229 134,230" fill="rgba(148,163,184,0.28)" stroke="rgba(148,163,184,0.5)" stroke-width="1"/>
+              </svg>
+              <div class="hud-box hud-b1"><span class="hud-label">concept_box_A</span></div>
+              <div class="hud-box hud-b2"><span class="hud-label">concept_box_B</span></div>
+              <div class="hud-box hud-b3"><span class="hud-label">concept_box_C</span></div>
+            </div>
+            <div class="cv-hud-footer">
+              <span>Motif: Bounding Boxes &amp; Grid</span>
+              <span>Not Actual Model Output</span>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Animated Metric Counters (all verified from Sanchay reports) -->
+        <div class="metrics-strip reveal" aria-label="Reported SANCHAY project figures">
+          <div class="glass-card metric-tile">
+            <span class="metric-value cyan" data-count-to="8" data-decimals="0">8</span>
+            <span class="metric-label">Major Indian Ports Modeled</span>
+          </div>
+          <div class="glass-card metric-tile">
+            <span class="metric-value blue" data-count-to="32000" data-decimals="0">32,000</span>
+            <span class="metric-label">Airbus Ship Detection Subset Scenes</span>
+          </div>
+          <div class="glass-card metric-tile">
+            <span class="metric-value purple" data-count-to="85.26" data-decimals="2" data-suffix="%">85.26%</span>
+            <span class="metric-label">Reported YOLOv8s mAP@50 (Epoch 15)</span>
+          </div>
+          <div class="glass-card metric-tile">
+            <span class="metric-value cyan" data-count-to="20.4" data-decimals="1" data-suffix="%">20.4%</span>
+            <span class="metric-label">HistGBM Delay MAE Drop With CV</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== B. ABOUT ME ==================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><i data-lucide="user" style="width:14px;height:14px;"></i> About Me</span>
+          <h2 class="section-title">Academic Profile &amp; Engineering Focus</h2>
+          <p class="section-subtitle">
+            Combining foundational AI/ML coursework with modular software engineering to understand how perception pipelines integrate into decision systems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-bio reveal">
+            <h3 style="margin-bottom:0.85rem;">Ashvini Kumar</h3>
+            <p>
+              I am an undergraduate <strong>B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)</strong>
+              student in the Department of Computer Science and Engineering at <strong>Manav Rachna University, Faridabad</strong>.
+            </p>
+            <p>
+              My academic interests center on <strong>computer vision</strong>, <strong>applied machine learning</strong>,
+              <strong>software architecture</strong>, and <strong>intelligent multi-stage systems</strong> — especially how raw visual inputs
+              (such as overhead port imagery) can be transformed into structured features that support downstream forecasting and optimization.
+            </p>
+            <p>
+              Rather than treating perception models in isolation, I focus on practical learning through structured academic projects:
+              isolating pipeline stages, validating chronologically to prevent data leakage, benchmarking against naive baselines, and
+              documenting limitations honestly. This e-portfolio serves as a living course submission where future syllabus updates,
+              lab reports, and experiments can be added incrementally.
+            </p>
+            <div class="tag-row" style="margin-top:1.1rem;">
+              <span class="tag cyan">Computer Vision</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag purple">Software Architecture</span>
+              <span class="tag">Intelligent Systems</span>
+              <span class="tag">Decision Support</span>
+            </div>
+          </div>
+
+          <aside class="glass-card about-meta-card reveal" aria-label="Student and course details">
+            <dl class="meta-list">
+              <div class="meta-row">
+                <dt>Student Name</dt>
+                <dd><span data-student="name">Ashvini Kumar</span> <span style="color:var(--text-muted);font-family:var(--font-mono);font-size:0.8rem;">(2K24CSUN01271)</span></dd>
+              </div>
+              <div class="meta-row">
+                <dt>University</dt>
+                <dd data-student="university">Manav Rachna University, Faridabad</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Department</dt>
+                <dd data-student="department">Computer Science and Engineering</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Degree</dt>
+                <dd data-student="degree">B.Tech CSE (Artificial Intelligence and Machine Learning)</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Course &amp; Code</dt>
+                <dd>
+                  <span data-student="course">Computer Vision and Architecture</span>
+                  <span class="placeholder-pill" data-student="courseCode">[ADD CORRECT COURSE CODE]</span>
+                </dd>
+              </div>
+              <div class="meta-row">
+                <dt>Faculty</dt>
+                <dd><span class="placeholder-pill" data-student="facultyName">[ADD COURSE FACULTY NAME]</span></dd>
+              </div>
+              <div class="meta-row">
+                <dt>Personal GitHub</dt>
+                <dd><span class="placeholder-pill" data-student="githubUsername">[ADD MY GITHUB USERNAME]</span></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== C. COURSE LEARNING MODULES ==================== -->
+    <section id="modules" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><i data-lucide="book-marked" style="width:14px;height:14px;"></i> Learning Index</span>
+          <h2 class="section-title">Course Learning Modules</h2>
+          <p class="section-subtitle">
+            Proposed core topics explored for <strong>Computer Vision and Architecture</strong>.
+            These 12 cards represent a working conceptual index to be aligned with and replaced by the official course syllabus when issued.
+          </p>
+        </div>
+
+        <div class="callout-banner info reveal">
+          <i data-lucide="info"></i>
+          <p>
+            <strong>Syllabus Alignment Note:</strong> Each module below summarizes conceptual understanding, practical context, and relevant technologies.
+            No completed lab experiment is claimed unless explicitly documented in the <a href="#coursework" class="inline-link">Coursework &amp; Experiments</a> section.
+          </p>
+        </div>
+
+        <div id="moduleFilters" class="filter-bar reveal" role="group" aria-label="Filter learning modules">
+          <button type="button" class="filter-pill active" data-module-filter="all">All Modules (12)</button>
+          <button type="button" class="filter-pill" data-module-filter="imaging">Imaging &amp; Filtering (4)</button>
+          <button type="button" class="filter-pill" data-module-filter="vision">Deep Learning &amp; Vision (5)</button>
+          <button type="button" class="filter-pill" data-module-filter="arch">Architecture &amp; Ops (3)</button>
+        </div>
+
+        <div id="modulesGrid" class="modules-grid reveal"></div>
+      </div>
+    </section>
+
+    <!-- ==================== D. FEATURED PROJECT: SANCHAY ==================== -->
+    <section id="sanchay" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><i data-lucide="ship" style="width:14px;height:14px;"></i> Featured Case Study</span>
+          <h2 class="section-title">SANCHAY — Intelligent Freight Forecasting &amp; Vessel Chartering</h2>
+          <p class="section-subtitle">
+            <em>Sanchay — Intelligent Freight Forecasting Model for Optimized Vessel Chartering and Bulk Cargo Procurement.</em>
+            Connecting overhead port imagery with freight forecasting and draft-constrained charter decisions across eight Indian ports.
+          </p>
+        </div>
+
+        <!-- Academic Integrity / Synthetic Disclosure -->
+        <div class="callout-banner reveal">
+          <i data-lucide="alert-triangle"></i>
+          <p>
+            <strong>Synthetic Benchmark Data Disclosure:</strong> The numeric forecasting history in SANCHAY (<strong>15 Jan 2023 – 18 Nov 2026</strong>)
+            is a <strong>calibrated synthetic v3 benchmark dataset</strong>, as documented in the A3 poster and Streamlit Model Performance screen.
+            All ML errors, port snapshots, and MILP cost savings demonstrate methodology and pipeline integration — not live commercial market performance or guaranteed savings.
+          </p>
+        </div>
+
+        <div class="project-meta-strip reveal">
+          <div class="glass-card project-meta-item">
+            <span>Hackathon Context</span>
+            <strong>SIH 2026 • SIH26006</strong>
+          </div>
+          <div class="glass-card project-meta-item">
+            <span>Team</span>
+            <strong>Code Alphabet (ID 134518)</strong>
+          </div>
+          <div class="glass-card project-meta-item">
+            <span>Report Contributors</span>
+            <strong>Ashvini, Lakshay &amp; Lavay</strong>
+          </div>
+          <div class="glass-card project-meta-item">
+            <span>Report Course / Guide</span>
+            <strong>CSH319C • Mr. Ashish Kumar Rai</strong>
+          </div>
+        </div>
+
+        <div id="sanchay-case-study" class="case-study-layout reveal">
+          <div id="sanchayTabs" class="glass-card case-study-nav" role="tablist" aria-label="Sanchay 16-section case study navigator"></div>
+          <article id="sanchayPanel" class="glass-card case-study-panel" role="tabpanel" aria-live="polite"></article>
+        </div>
+
+        <!-- Transparent Source Discrepancy Audit -->
+        <div id="discrepancyCard" class="glass-card audit-card reveal">
+          <button id="discrepancyToggle" type="button" class="audit-toggle" aria-expanded="false" aria-controls="discrepancyBody">
+            <div class="audit-toggle-left">
+              <i data-lucide="git-compare"></i>
+              <div>
+                <h3>Source Document Discrepancy Audit (7 Items Found)</h3>
+                <span>Transparent comparison between <code>Sanchay_Project_Report.docx</code>, <code>Sanchay_Poster_A3_Complete.pdf</code>, and embedded dashboard screenshots</span>
+              </div>
+            </div>
+            <i data-lucide="chevron-down" class="module-chevron"></i>
+          </button>
+          <div id="discrepancyBody" class="audit-body">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Topic</th>
+                    <th>Report (DOCX Text / Table)</th>
+                    <th>A3 Poster / Dashboard UI Screenshot</th>
+                    <th>Portfolio Handling</th>
+                  </tr>
+                </thead>
+                <tbody id="discrepancyTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== E. INTERACTIVE SYSTEM ARCHITECTURE ==================== -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><i data-lucide="cpu" style="width:14px;height:14px;"></i> System Architecture</span>
+          <h2 class="section-title">Interactive Four-Tier Multimodal Pipeline</h2>
+          <p class="section-subtitle">
+            Click or press <kbd>Enter</kbd> on any module node in the high-level SVG diagram to inspect its inputs, processing steps, outputs, technologies, and source file — or switch to the detailed Mermaid.js data-flow diagram.
+          </p>
+        </div>
+
+        <div class="arch-toolbar reveal">
+          <div class="segmented-control" role="tablist" aria-label="Switch architecture diagram view">
+            <button id="btnArchHigh" type="button" class="seg-btn active" role="tab" aria-selected="true" aria-controls="archViewHigh">
+              High-Level 4-Tier Diagram (Clickable)
+            </button>
+            <button id="btnArchFlow" type="button" class="seg-btn" role="tab" aria-selected="false" aria-controls="archViewFlow">
+              Detailed Artifact Data-Flow (Mermaid.js)
+            </button>
+          </div>
+          <span style="font-family:var(--font-mono);font-size:0.75rem;color:var(--text-muted);">
+            Scroll horizontally on narrow screens for full readability
+          </span>
+        </div>
+
+        <div id="archViewHigh" class="arch-layout reveal">
+          <div class="glass-card arch-diagram-card">
+            <div id="archSvgWrap" class="arch-svg-wrap"></div>
+          </div>
+          <aside id="archInspector" class="glass-card arch-inspector" aria-live="polite" aria-label="Selected architecture module details"></aside>
+        </div>
+
+        <div id="archViewFlow" class="glass-card mermaid-card reveal" hidden>
+          <div class="mermaid-scroll">
+            <div id="mermaidDiagram" aria-label="Detailed Mermaid data-flow diagram"></div>
+            <div id="mermaidFallback" class="mermaid-fallback" hidden>
+              <div class="mf-step"><strong>Tier 1: Data Ingestion</strong>Sanchay_Numeric_Dataset_v3.xlsx → sanchay_v3_pipeline.py → sanchay_ml_features_v3.csv (train ≤ 2025-05-31, test ≥ 2025-07-01).</div>
+              <div class="mf-step"><strong>Tier 2: Vision &amp; ML</strong>GE_1.jpg / upload → YOLOv8s (best.pt) → congestion index → HistGBM / LightGBM / XGBoost → models/*.joblib.</div>
+              <div class="mf-step"><strong>Tier 3: Prescriptive OR</strong>milp_port_vessel_params.csv + predicted delay/rate → scipy.optimize.milp (HiGHS) → integer trips x(p,c).</div>
+              <div class="mf-step"><strong>Tier 4: Presentation</strong>app.py on Streamlit Cloud renders 5 tabs, charts, scene detection preview, and CSV charter plan export.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== F. COMPUTER VISION SHOWCASE ==================== -->
+    <section id="cv-showcase" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><i data-lucide="scan" style="width:14px;height:14px;"></i> Computer Vision Showcase</span>
+          <h2 class="section-title">YOLOv8s Overhead Ship Detection Pipeline</h2>
+          <p class="section-subtitle">
+            Reported training configuration and Epoch 15 metrics from <code>CVIP_project.ipynb</code> (<code>results.csv</code>), paired with an interactive conceptual bounding-box demo.
+          </p>
+        </div>
+
+        <div class="cv-top-grid reveal">
+          <div class="glass-card cv-kpi">
+            <span class="kpi-num">85.26%</span>
+            <span class="kpi-label">mAP@50 (0.85262)</span>
+          </div>
+          <div class="glass-card cv-kpi">
+            <span class="kpi-num">84.89%</span>
+            <span class="kpi-label">Precision (0.84885)</span>
+          </div>
+          <div class="glass-card cv-kpi">
+            <span class="kpi-num">77.99%</span>
+            <span class="kpi-label">Recall (0.77992)</span>
+          </div>
+          <div class="glass-card cv-kpi">
+            <span class="kpi-num">57.81%</span>
+            <span class="kpi-label">mAP@50-95 (0.57808)</span>
+          </div>
+        </div>
+
+        <div class="cv-specs-row reveal">
+          <span class="spec-chip"><strong>Dataset:</strong> Airbus Ship Detection Subset</span>
+          <span class="spec-chip"><strong>Total:</strong> 32,000 images (30k ship / 2k empty)</span>
+          <span class="spec-chip"><strong>Split:</strong> 25,600 train / 6,400 val</span>
+          <span class="spec-chip"><strong>Model:</strong> YOLOv8s (1 class, <code>best.pt</code>)</span>
+          <span class="spec-chip"><strong>Epochs:</strong> 15 (Val Box Loss: 1.01623)</span>
+          <span class="spec-chip"><strong>Environment:</strong> NVIDIA Tesla T4 GPU</span>
+        </div>
+
+        <div class="cv-workspace-grid reveal">
+          <!-- Interactive Illustrative Bounding-Box Visualization -->
+          <div class="glass-card cv-demo-card">
+            <div class="chart-card-head">
+              <div>
+                <h3>Interactive Confidence Threshold Concept</h3>
+                <p>Adjust threshold to see how detections filter — <strong>simulated graphic, NOT real model output</strong>.</p>
+              </div>
+              <span class="tag amber">Illustrative Only</span>
+            </div>
+            <div class="cv-demo-svg-wrap">
+              <svg id="cvDemoSvg" viewBox="0 0 800 420" width="100%" role="img" aria-label="Simulated overhead schematic demonstrating bounding-box confidence filtering">
+                <defs>
+                  <pattern id="cvGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(34,211,238,0.12)" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="800" height="420" fill="#061426"/>
+                <rect width="800" height="420" fill="url(#cvGrid)"/>
+                <!-- Stylized simulated vessel silhouettes -->
+                <g fill="#334155" stroke="#94a3b8" stroke-width="1.3">
+                  <polygon points="130,175 200,145 224,154 206,178 136,198"/>
+                  <polygon points="374,126 438,108 456,118 440,132 378,144"/>
+                  <polygon points="520,285 606,245 632,256 612,282 528,318"/>
+                  <polygon points="262,302 318,286 332,296 318,308 264,320"/>
+                  <polygon points="656,138 702,126 714,135 702,146 658,154"/>
+                </g>
+                <rect x="16" y="14" width="430" height="28" rx="6" fill="rgba(15,23,42,0.9)" stroke="rgba(245,158,11,0.65)"/>
+                <text x="28" y="32" fill="#fbbf24" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SIMULATED CONCEPT BOXES — NOT ACTUAL YOLOv8s OUTPUT</text>
+                <g id="cvDemoOverlayGroup"></g>
+              </svg>
+            </div>
+            <div class="cv-controls">
+              <div class="slider-wrap">
+                <label for="confSlider"><strong>Confidence &ge;</strong> <code id="confValue">0.50</code></label>
+                <input id="confSlider" type="range" min="0.30" max="0.95" step="0.01" value="0.50" />
+                <span class="tag cyan">Shown: <span id="cvDetectedCount">4</span>/5</span>
+              </div>
+              <div class="toggle-wrap">
+                <label><input id="toggleBoxes" type="checkbox" checked /> Boxes</label>
+                <label><input id="toggleLabels" type="checkbox" checked /> Labels</label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chart.js Epoch Training Progression -->
+          <div class="glass-card cv-chart-card">
+            <div class="chart-card-head">
+              <div>
+                <h3>Reported YOLOv8s Training Checkpoints</h3>
+                <p>Exact tabulated values from <code>results.csv</code> (Epochs 1, 5, 10, 15 — metrics still rising at Epoch 15).</p>
+              </div>
+            </div>
+            <div class="chart-box tall">
+              <canvas id="yoloEpochChart" aria-label="Line chart of YOLOv8s mAP50, Precision, Recall, and mAP50-95 across Epochs 1, 5, 10, and 15"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Separate Reported Inference Runs (NOT conflated!) -->
+        <div class="inference-runs-grid reveal">
+          <div class="glass-card inference-run-card">
+            <h4>Reported Test Run A — <code>sample_scenes/GE_1.jpg</code></h4>
+            <span class="run-meta">Source: DOCX Report Section 5.3 (run_cv_on_scenes.py)</span>
+            <p style="font-size:0.87rem;">
+              <code>ship_count = 2</code> • <code>mean_box_area = 0.003763</code> • <code>total_box_area = 0.007527</code> • <code>mean_conf = 0.61532</code>.
+              Output filename logged as <code>pred_GE_1.jpg</code> (upload placeholder left unpopulated in DOCX Fig. 5.1; add original image to <code>assets/images/</code>).
+            </p>
+          </div>
+          <div class="glass-card inference-run-card">
+            <h4>Reported Test Run B — <code>Images (1).jpg</code></h4>
+            <span class="run-meta">Source: A3 Poster Fig. 1 &amp; DOCX Fig. 4.3 Screenshot</span>
+            <p style="font-size:0.87rem;">
+              <strong>5 ships detected</strong> inside the Streamlit Ship Detection tab with reported confidences
+              <code>0.84, 0.85, 0.87, 0.88, 0.89</code> (mean confidence <strong>0.87</strong>). Distinct image from Run A above.
+            </p>
+          </div>
+        </div>
+
+        <!-- Core Vision Concepts -->
+        <div class="cv-concepts-grid reveal">
+          <article class="glass-card concept-card">
+            <h4>Bounding Boxes</h4>
+            <p>Axis-aligned rectangles <code>(x, y, w, h)</code> localizing each vessel in image coordinates. Box area totals offer a coarse proxy for anchorage footprint occupancy.</p>
+          </article>
+          <article class="glass-card concept-card">
+            <h4>Confidence Scores</h4>
+            <p>Model-estimated likelihood (0–1) that a box encloses a ship. Raising the threshold trims false positives but can drop fainter or smaller vessels.</p>
+          </article>
+          <article class="glass-card concept-card">
+            <h4>Precision &amp; Recall</h4>
+            <p><strong>Precision (84.89%)</strong> tracks how many predicted boxes are actual ships; <strong>Recall (77.99%)</strong> tracks what share of real ships are found — vital to avoid undercounting queues.</p>
+          </article>
+          <article class="glass-card concept-card">
+            <h4>mAP@50 &amp; mAP@50-95</h4>
+            <p>Mean Average Precision at IoU &ge; 0.50 (<strong>85.26%</strong>) measures overall detection quality, while mAP@50-95 (<strong>57.81%</strong>) evaluates stricter box tightness.</p>
+          </article>
+          <article class="glass-card concept-card">
+            <h4>Training vs. Validation</h4>
+            <p>Separating <strong>25,600 training</strong> from <strong>6,400 validation</strong> images verifies generalization on unseen overhead scenes and tracks overfitting via validation box loss.</p>
+          </article>
+          <article class="glass-card concept-card">
+            <h4>Why Detection Aids Congestion Estimation</h4>
+            <p>Counting ships visually converts pixels into queue signals (<code>anchorage_vessel_count</code>) and can detect vessels that are not actively broadcasting AIS transponders.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== G. INTERACTIVE RESULTS DASHBOARD ==================== -->
+    <section id="results" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><i data-lucide="bar-chart-3" style="width:14px;height:14px;"></i> Results Dashboard</span>
+          <h2 class="section-title">Quantitative Evaluation &amp; Honest Benchmarks</h2>
+          <p class="section-subtitle">
+            All figures reflect exact reported values evaluated chronologically on the <strong>synthetic v3 benchmark dataset</strong> (15 Jan 2023 – 18 Nov 2026; train ≤ 2025-05-31, test ≥ 2025-07-01).
+          </p>
+        </div>
+
+        <div class="results-grid reveal">
+          <!-- Chart 1: Port Delay Prediction -->
+          <article class="glass-card chart-card">
+            <div class="chart-card-head">
+              <div>
+                <h3>Port Delay Prediction (MAE in Days)</h3>
+                <p>CV features cut HistGBM MAE by <strong>20.4%</strong> (0.56658 → 0.45074 d) and LightGBM MAE by <strong>19.0%</strong> (0.55533 → 0.44996 d, R² = 0.4775).</p>
+              </div>
+            </div>
+            <div class="chart-box">
+              <canvas id="delayMaeChart" aria-label="Grouped bar chart comparing port delay MAE with and without CV features across HistGBM, LightGBM, and XGBoost"></canvas>
+            </div>
+            <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.8rem;">
+              XGBoost With_CV recorded MAE 0.45783 days and highest reported R² (<strong>0.4783</strong>). HistGBM R² rose from 0.1722 to 0.4733.
+            </p>
+          </article>
+
+          <!-- Chart 2: Freight Forecasting w/ Baseline Toggle -->
+          <article class="glass-card chart-card">
+            <div class="chart-card-head">
+              <div>
+                <h3>7-Day Freight Forecasting Evaluation</h3>
+                <p>Switch metrics to inspect log-return error, USD/MT baseline, and negative R².</p>
+              </div>
+              <div class="segmented-control" role="group" aria-label="Freight metric view">
+                <button type="button" class="seg-btn active" data-freight-mode="price">Price MAE</button>
+                <button type="button" class="seg-btn" data-freight-mode="logret">Log-Ret MAE</button>
+                <button type="button" class="seg-btn" data-freight-mode="r2">R² Score</button>
+              </div>
+            </div>
+            <div class="chart-box">
+              <canvas id="freightChart" aria-label="Bar chart of 7-day freight forecasting performance across HistGBM, LightGBM, and XGBoost"></canvas>
+            </div>
+            <div id="freightCallout" class="inline-callout" style="border-left-color:var(--accent-rose);background:rgba(251,113,133,0.08);"></div>
+          </article>
+        </div>
+
+        <!-- Chart 3: Port Snapshot (18 Nov 2026) -->
+        <article class="glass-card chart-card reveal">
+          <div class="chart-card-head">
+            <div>
+              <h3>8-Port Congestion &amp; Forecast Snapshot (18 Nov 2026 — Synthetic v3)</h3>
+              <p>99 total anchored vessels across 8 Indian ports (from A3 Poster snapshot table). Visakhapatnam has the most ships (23); Mundra has the longest predicted delay (3.42 d).</p>
+            </div>
+            <div class="segmented-control" role="group" aria-label="Port snapshot metric">
+              <button type="button" class="seg-btn active" data-port-mode="ships">Vessels</button>
+              <button type="button" class="seg-btn" data-port-mode="delay">Delay (d)</button>
+              <button type="button" class="seg-btn" data-port-mode="index">Congestion Index</button>
+              <button type="button" class="seg-btn" data-port-mode="rate">Rate ($/MT)</button>
+            </div>
+          </div>
+          <div class="chart-box tall">
+            <canvas id="portsSnapshotChart" aria-label="Horizontal bar chart comparing 8 Indian ports on 18 November 2026 synthetic benchmark snapshot"></canvas>
+          </div>
+        </article>
+
+        <!-- STRICTLY SEPARATED Optimization Benchmarks -->
+        <div class="opt-split-grid reveal">
+          <article class="glass-card opt-card">
+            <span class="opt-badge notebook">Experiment A • Standalone Notebook Benchmark</span>
+            <h3>HiGHS MILP Test Script (<code>train_and_optimize.py</code>)</h3>
+            <p style="font-size:0.86rem;">
+              Documented independently in report Section 5.4. <strong>Not the same run</strong> as the multi-port Streamlit dashboard scenario beside it.
+            </p>
+            <div class="opt-stats-grid">
+              <div class="opt-stat"><span>Solver / Status</span><strong>HiGHS • Optimal (7)</strong></div>
+              <div class="opt-stat"><span>Benchmark Objective</span><strong>942,000.0</strong></div>
+            </div>
+            <div class="table-wrap">
+              <table style="min-width:420px;">
+                <thead><tr><th>Port</th><th>Vessel Class</th><th>Cargo (MT)</th><th>Draft (V/P)</th></tr></thead>
+                <tbody>
+                  <tr><td>Paradip</td><td>Capesize (1)</td><td>130,500</td><td>15.21 / 16.0 m</td></tr>
+                  <tr><td>Visakhapatnam</td><td>Handysize (1)</td><td>30,250</td><td>8.71 / 14.5 m</td></tr>
+                  <tr><td>Visakhapatnam</td><td>Panamax (1)</td><td>66,500</td><td>12.75 / 14.5 m</td></tr>
+                  <tr><td>Haldia</td><td>Handysize (1)</td><td>30,500</td><td>8.74 / 9.0 m</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="glass-card opt-card">
+            <span class="opt-badge dashboard">Experiment B • Live Dashboard Scenario</span>
+            <h3>4-Port Allocation Plan (<code>app.py</code> Snapshot)</h3>
+            <p style="font-size:0.86rem;">
+              Separate full demand instance (380,000 MT demand across Paradip, Visakhapatnam, Haldia, Mundra). Savings are <strong>indicative</strong> and depend on an unproven rate forecast.
+            </p>
+            <div class="opt-stats-grid">
+              <div class="opt-stat"><span>Expected Cost</span><strong>$9,010,911.24</strong></div>
+              <div class="opt-stat"><span>Spot-Only Savings</span><strong>$682,282 (7.0%)</strong></div>
+              <div class="opt-stat"><span>Cargo Allocated</span><strong>385,750 MT</strong></div>
+              <div class="opt-stat"><span>Voyages Planned</span><strong>11 (forward)</strong></div>
+            </div>
+            <div class="chart-box" style="height:210px;">
+              <canvas id="optimizationChart" aria-label="Bar chart comparing Spot Only versus 7-Day Forward Only versus Spot and Forward expected cost"></canvas>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== H. ACADEMIC COURSEWORK & EXPERIMENTS ==================== -->
+    <section id="coursework" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><i data-lucide="folder-kanban" style="width:14px;height:14px;"></i> Academic Log</span>
+          <h2 class="section-title">Coursework &amp; Experiments</h2>
+          <p class="section-subtitle">
+            Structured placeholder slots ready for future graded work. No completed assignments are fabricated — edit the <code>courseworkEntries</code> array in <code>assets/js/data.js</code> to add entries without changing layout code.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter coursework category">
+          <button type="button" class="filter-pill active" data-cw-filter="All">All Slots</button>
+          <button type="button" class="filter-pill" data-cw-filter="Assignments">Assignments</button>
+          <button type="button" class="filter-pill" data-cw-filter="Experiments">Experiments</button>
+          <button type="button" class="filter-pill" data-cw-filter="Lab Reports">Lab Reports</button>
+          <button type="button" class="filter-pill" data-cw-filter="Presentations">Presentations</button>
+          <button type="button" class="filter-pill" data-cw-filter="Research Papers">Research Papers</button>
+          <button type="button" class="filter-pill" data-cw-filter="Reflections">Reflections</button>
+        </div>
+
+        <div id="courseworkGrid" class="coursework-grid reveal"></div>
+      </div>
+    </section>
+
+    <!-- ==================== I. SKILLS AND TECHNOLOGIES ==================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><i data-lucide="wrench" style="width:14px;height:14px;"></i> Stack &amp; Tools</span>
+          <h2 class="section-title">Skills and Technologies</h2>
+          <p class="section-subtitle">
+            Categorized transparently as <strong>Project Technology</strong> (used inside SANCHAY or this portfolio) or <strong>Learning Interest</strong> (planned study area).
+          </p>
+        </div>
+        <div id="skillsGrid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== J. REPORTS AND RESOURCES ==================== -->
+    <section id="resources" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><i data-lucide="file-archive" style="width:14px;height:14px;"></i> Downloads &amp; Links</span>
+          <h2 class="section-title">Reports and Resources</h2>
+          <p class="section-subtitle">
+            Direct access to the live SANCHAY deployment, team source repository, references, and local slots for PDF uploads.
+            Note that the shared team repository is kept strictly separate from my personal GitHub profile.
+          </p>
+        </div>
+
+        <div class="callout-banner info reveal">
+          <i data-lucide="user-check"></i>
+          <p>
+            <strong>Separate GitHub Profiles:</strong> Personal GitHub profile: <span class="placeholder-pill" data-student="githubUsername">[ADD MY GITHUB USERNAME]</span>.
+            Team project source code: <code>github.com/lavaychoudhary/Sanchay-intelligent-freight-forecasting-platform</code> (teammate-hosted SANCHAY repository).
+          </p>
+        </div>
+
+        <div id="resourcesGrid" class="resources-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== K. LEARNING REFLECTION ==================== -->
+    <section id="reflection" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><i data-lucide="compass" style="width:14px;height:14px;"></i> Critical Reflection</span>
+          <h2 class="section-title">Learning Reflection</h2>
+          <p class="section-subtitle">
+            An honest engineering reflection on what worked, what fell short, and what building a multimodal academic prototype revealed.
+          </p>
+        </div>
+
+        <div class="reflection-grid reveal">
+          <article class="glass-card reflection-card">
+            <span class="ref-idx">01 // PERCEPTION TO DECISIONS</span>
+            <h3>Connecting Computer Vision to a Real-World Problem</h3>
+            <p>
+              Training an object detector to reach 85.26% mAP@50 is only half the engineering problem. Seeing how raw vessel bounding boxes translate into an anchorage congestion index — and measurably lower port delay error — underscored that computer vision gains real utility only when bridged to domain-specific downstream decisions.
+            </p>
+          </article>
+
+          <article class="glass-card reflection-card">
+            <span class="ref-idx">02 // SYSTEM DESIGN</span>
+            <h3>Why Architecture Matters in Multimodal Systems</h3>
+            <p>
+              Decoupling ingestion, vision inference, tabular ML, optimization, and UI into clear script boundaries and file artifacts made debugging far more manageable. When synthetic benchmarks or model weights needed swapping, the four-tier contract isolated changes instead of breaking the whole pipeline.
+            </p>
+          </article>
+
+          <article class="glass-card reflection-card">
+            <span class="ref-idx">03 // EVALUATION HONESTY</span>
+            <h3>Challenges of Model Evaluation</h3>
+            <p>
+              A single headline number rarely tells the full story. Comparing models across both MAE and R² alongside naive baselines revealed that while CV features clearly helped delay estimation, the freight rate model still lagged a simple no-change baseline ($0.61/MT vs. $0.45/MT). Likewise, 77.99% recall matters because missed ships understate congestion.
+            </p>
+          </article>
+
+          <article class="glass-card reflection-card">
+            <span class="ref-idx">04 // DATA INTEGRITY</span>
+            <h3>Importance of Preventing Data Leakage</h3>
+            <p>
+              Time-series problems punish random train/test splits. Enforcing a chronological holdout — training through 31 May 2025 and evaluating from 1 July 2025 onward — gave a realistic test of out-of-sample error and highlighted why clear reporting (catching the DOCX prose vs. Fig. 4.2 gap) is essential for reproducibility.
+            </p>
+          </article>
+
+          <article class="glass-card reflection-card">
+            <span class="ref-idx">05 // UNCERTAINTY</span>
+            <h3>Limitations of Forecasting</h3>
+            <p>
+              Negative R² (-0.5446) on 7-day freight returns and reliance on synthetic benchmark history reinforced a crucial lesson: optimization outputs inherit the uncertainty of their predictive inputs. A solver can report “Optimal” status mathematically while still resting on weak price assumptions in reality.
+            </p>
+          </article>
+
+          <article class="glass-card reflection-card">
+            <span class="ref-idx">06 // NEXT STEPS</span>
+            <h3>Future Learning Goals</h3>
+            <p>
+              Moving forward, I plan to deepen my understanding of low-level image processing and CNN internals aligned with the official syllabus, train detectors further to inspect false-negative patterns, explore SHAP explainability and real-world SAR/AIS fusion, and learn stochastic optimization so decisions stay robust under forecast uncertainty.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== L. FOOTER ==================== -->
+  <footer id="siteFooter" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-mark" style="margin-bottom:0.8rem;">
+            <img src="assets/images/favicon.svg" alt="" width="28" height="28" />
+            <span>CV<em>&amp;</em>Arch E-Portfolio</span>
+          </div>
+          <p style="font-size:0.88rem;max-width:420px;">
+            <strong data-student="name">Ashvini Kumar</strong><br />
+            <span data-student="degree">B.Tech CSE (Artificial Intelligence and Machine Learning)</span><br />
+            <span data-student="university">Manav Rachna University, Faridabad</span>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Course Information</h4>
+          <ul class="footer-list">
+            <li>Course: <span data-student="course">Computer Vision and Architecture</span></li>
+            <li>Code: <span class="placeholder-pill" data-student="courseCode">[ADD CORRECT COURSE CODE]</span></li>
+            <li>Faculty: <span class="placeholder-pill" data-student="facultyName">[ADD COURSE FACULTY NAME]</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact &amp; Profiles</h4>
+          <ul class="footer-list">
+            <li>GitHub: <a href="#resources" data-github-personal class="inline-link"><span data-student="githubUsername">[ADD MY GITHUB USERNAME]</span></a></li>
+            <li>Email: <span class="placeholder-pill" data-student="emailPlaceholder">[ADD EMAIL ADDRESS]</span></li>
+            <li>Team Repo: <a href="https://github.com/lavaychoudhary/Sanchay-intelligent-freight-forecasting-platform" target="_blank" rel="noopener noreferrer" class="inline-link">Sanchay (GitHub)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-student="copyrightYear">2026</span> <span data-student="name">Ashvini Kumar</span>. All rights reserved.</span>
+        <span>
+          Academic Disclaimer: Built for university coursework evaluation. SANCHAY numeric results reflect a synthetic v3 benchmark dataset; simulated bounding boxes are illustrative only.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="backToTop" type="button" class="back-to-top" aria-label="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- Toast notifications -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+</body>
+</html>

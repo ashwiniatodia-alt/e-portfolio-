@@ -1,0 +1,24 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Optional local preview / node artifacts (not required for static site)
+node_modules/
+dist/
+.cache/
+
+# Python helper caches if previewed with http.server or scripts
+__pycache__/
+*.pyc
